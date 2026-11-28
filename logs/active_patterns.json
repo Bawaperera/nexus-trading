@@ -1,12 +1,12 @@
 {
-  "scan_time": "2026-11-28T14:48:44.075869+00:00",
-  "btc_price": 59181.52,
+  "scan_time": "2026-11-28T21:58:12.831181+00:00",
+  "btc_price": 59202.83,
   "daily_trend": "bearish",
   "4h_trend": "bearish",
   "weekly_trend": "bearish",
   "bull_count": 0,
   "fg_value": 10,
-  "sentiment_score": -0.3582,
+  "sentiment_score": -0.368,
   "patterns": [
     {
       "name": "head_and_shoulders",
@@ -14,9 +14,9 @@
       "timeframe": "1h",
       "status": "BREAKOUT",
       "entry": 59302.5,
-      "stop_loss": 60227.96,
+      "stop_loss": 60219.3,
       "target": 56505.01,
-      "risk_reward": 3.02,
+      "risk_reward": 3.05,
       "confidence": 0.75,
       "score": 69,
       "n_confluences": 4,
@@ -37,9 +37,9 @@
         "+19 Pattern confidence 75%",
         "+20 MTF 4/4 timeframes aligned",
         "+5 Status: BREAKOUT",
-        "+15 Volume 2.5\u00d7 average",
+        "+15 Volume 4.0\u00d7 average",
         "+0 RSI 26 (risky)",
-        "+10 Sentiment -0.36"
+        "+10 Sentiment -0.37"
       ]
     },
     {
@@ -71,9 +71,44 @@
         "+16 Pattern confidence 65%",
         "+20 MTF 4/4 timeframes aligned",
         "+5 Status: BREAKOUT",
-        "+15 Volume 2.5\u00d7 average",
+        "+15 Volume 4.0\u00d7 average",
         "+0 RSI 26 (risky)",
-        "+10 Sentiment -0.36",
+        "+10 Sentiment -0.37",
+        "R:R 1.0 < 2.0 min: auto-trade blocked (unlocks at RETEST_CONFIRMED)"
+      ]
+    },
+    {
+      "name": "descending_triangle",
+      "direction": "bearish",
+      "timeframe": "4h",
+      "status": "BREAKOUT",
+      "entry": 58833.6,
+      "stop_loss": 64523.2,
+      "target": 53215.6,
+      "risk_reward": 0.99,
+      "confidence": 0.65,
+      "score": 66,
+      "n_confluences": 4,
+      "tradeable_signal": true,
+      "tradeable_autotrade": false,
+      "already_traded": false,
+      "component_scores": {
+        "pattern": 16,
+        "mtf": 20,
+        "retest": 5,
+        "volume": 15,
+        "rsi": 0,
+        "sentiment": 10,
+        "onchain": 0,
+        "memory": 0
+      },
+      "reasons": [
+        "+16 Pattern confidence 65%",
+        "+20 MTF 4/4 timeframes aligned",
+        "+5 Status: BREAKOUT",
+        "+15 Volume 4.0\u00d7 average",
+        "+0 RSI 26 (risky)",
+        "+10 Sentiment -0.37",
         "R:R 1.0 < 2.0 min: auto-trade blocked (unlocks at RETEST_CONFIRMED)"
       ]
     },
@@ -83,7 +118,7 @@
       "timeframe": "1h",
       "status": "BREAKOUT",
       "entry": 59052.09,
-      "stop_loss": 62127.95,
+      "stop_loss": 62119.29,
       "target": 56004.19,
       "risk_reward": 0.99,
       "confidence": 0.65,
@@ -106,9 +141,9 @@
         "+16 Pattern confidence 65%",
         "+20 MTF 4/4 timeframes aligned",
         "+5 Status: BREAKOUT",
-        "+15 Volume 2.5\u00d7 average",
+        "+15 Volume 4.0\u00d7 average",
         "+0 RSI 26 (risky)",
-        "+10 Sentiment -0.36",
+        "+10 Sentiment -0.37",
         "R:R 1.0 < 2.0 min: auto-trade blocked (unlocks at RETEST_CONFIRMED)"
       ]
     }

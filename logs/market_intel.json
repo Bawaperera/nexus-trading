@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-11-29T11:16:36.269655+00:00",
-  "composite_signal": 0.02,
+  "timestamp": "2026-11-29T19:44:51.195947+00:00",
+  "composite_signal": 0.0,
   "signal_label": "Neutral",
   "onchain_score_adj": 0,
   "warnings": [],
@@ -30,15 +30,15 @@
   },
   "trending": {
     "trending_coins": [
-      "World Liberty Financial",
-      "Zylo Ecosystem",
-      "Bitcoin",
-      "Sui",
+      "PumpChan",
+      "Pepe Intelligence",
       "Pudgy Penguins",
-      "Bittensor",
-      "Pi Network"
+      "Zylo Ecosystem",
+      "EVAA Protocol",
+      "World Liberty Financial",
+      "Derive"
     ],
-    "btc_in_trending": true,
+    "btc_in_trending": false,
     "trend_count": 7
   }
 }

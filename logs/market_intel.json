@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-11-29T02:49:54.951878+00:00",
-  "composite_signal": 0.0,
+  "timestamp": "2026-11-29T11:16:36.269655+00:00",
+  "composite_signal": 0.02,
   "signal_label": "Neutral",
   "onchain_score_adj": 0,
   "warnings": [],
@@ -31,14 +31,14 @@
   "trending": {
     "trending_coins": [
       "World Liberty Financial",
-      "USD1",
-      "Venice Token",
       "Zylo Ecosystem",
-      "NEAR Protocol",
-      "Hedera",
-      "Beldex"
+      "Bitcoin",
+      "Sui",
+      "Pudgy Penguins",
+      "Bittensor",
+      "Pi Network"
     ],
-    "btc_in_trending": false,
+    "btc_in_trending": true,
     "trend_count": 7
   }
 }

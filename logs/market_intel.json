@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-11-30T01:43:31.627323+00:00",
-  "composite_signal": 0.0,
+  "timestamp": "2026-11-30T10:50:48.159934+00:00",
+  "composite_signal": 0.02,
   "signal_label": "Neutral",
   "onchain_score_adj": 0,
   "warnings": [],
@@ -32,13 +32,13 @@
     "trending_coins": [
       "EVAA Protocol",
       "World Liberty Financial",
-      "Pudgy Penguins",
+      "Euler",
       "FIGHT",
-      "Lighter",
-      "Official Trump",
-      "Solana"
+      "Pudgy Penguins",
+      "Bitcoin",
+      "Pons"
     ],
-    "btc_in_trending": false,
+    "btc_in_trending": true,
     "trend_count": 7
   }
 }

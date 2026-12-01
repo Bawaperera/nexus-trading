@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T23:50:14.409668+00:00",
+  "timestamp": "2026-12-01T13:18:35.647325+00:00",
   "composite_signal": 0.02,
   "signal_label": "Neutral",
   "onchain_score_adj": 0,
@@ -20,7 +20,7 @@
         "title": "ISM Manufacturing PMI",
         "time_utc": "10:00 UTC",
         "impact": "Medium",
-        "hours_until": 15.2,
+        "hours_until": 1.7,
         "forecast": "55.0",
         "previous": "55.5"
       },
@@ -28,13 +28,13 @@
         "title": "JOLTS Job Openings",
         "time_utc": "10:00 UTC",
         "impact": "Medium",
-        "hours_until": 15.2,
+        "hours_until": 1.7,
         "forecast": "7.44M",
         "previous": "7.52M"
       }
     ],
     "risk_level": "low",
-    "hours_until_next": 15.2,
+    "hours_until_next": 1.7,
     "event_count_24h": 2
   },
   "social": {
@@ -47,13 +47,13 @@
   },
   "trending": {
     "trending_coins": [
-      "World Liberty Financial",
-      "Venice Token",
-      "EVAA Protocol",
-      "Pudgy Penguins",
+      "AsenseAI",
+      "Hyperliquid",
       "Extended",
-      "PumpChan",
-      "Bitcoin"
+      "Pudgy Penguins",
+      "World Liberty Financial",
+      "Bitcoin",
+      "EVAA Protocol"
     ],
     "btc_in_trending": true,
     "trend_count": 7

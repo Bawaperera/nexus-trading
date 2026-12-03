@@ -1700,3 +1700,5 @@ timestamp,pattern,direction,timeframe,status,score,confluences,entry,stop_loss,t
 2026-11-29T11:16:36.993601+00:00,double_top,bearish,1h,BREAKOUT,69,4,58895.27,60228.99,57590.54,0.98,False,-0.3836,11
 2026-11-29T11:16:37.600665+00:00,descending_triangle,bearish,daily,BREAKOUT,66,4,58726.24,85075.15,32601.49,0.99,False,-0.3836,11
 2026-11-29T11:16:38.214211+00:00,descending_triangle,bearish,4h,BREAKOUT,66,4,58696.66,64534.55,52941.72,0.99,False,-0.3836,11
+2026-12-03T15:26:17.768552+00:00,double_top,bearish,4h,AWAITING_RETEST,68,4,57778.73,61653.58,54132.38,0.94,False,-0.0814,13
+2026-12-03T15:26:18.393932+00:00,descending_triangle,bearish,4h,AWAITING_RETEST,65,4,58145.45,62328.49,54190.92,0.95,False,-0.0814,13

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T08:48:35.190361+00:00",
+  "timestamp": "2026-12-04T17:35:13.903998+00:00",
   "composite_signal": 0.02,
   "signal_label": "Neutral",
   "onchain_score_adj": 0,
@@ -15,51 +15,10 @@
     "top_trader_ls": 1.0
   },
   "macro": {
-    "upcoming_events": [
-      {
-        "title": "Average Hourly Earnings m/m",
-        "time_utc": "08:30 UTC",
-        "impact": "High",
-        "hours_until": 4.7,
-        "forecast": "0.3%",
-        "previous": "0.4%"
-      },
-      {
-        "title": "Non-Farm Employment Change",
-        "time_utc": "08:30 UTC",
-        "impact": "High",
-        "hours_until": 4.7,
-        "forecast": "92K",
-        "previous": "165K"
-      },
-      {
-        "title": "Unemployment Rate",
-        "time_utc": "08:30 UTC",
-        "impact": "High",
-        "hours_until": 4.7,
-        "forecast": "4.1%",
-        "previous": "4.1%"
-      },
-      {
-        "title": "Prelim UoM Consumer Sentiment",
-        "time_utc": "10:00 UTC",
-        "impact": "Medium",
-        "hours_until": 6.2,
-        "forecast": "53.4",
-        "previous": "51.0"
-      },
-      {
-        "title": "Prelim UoM Inflation Expectations",
-        "time_utc": "10:00 UTC",
-        "impact": "Medium",
-        "hours_until": 6.2,
-        "forecast": "",
-        "previous": "4.3%"
-      }
-    ],
-    "risk_level": "medium",
-    "hours_until_next": 4.7,
-    "event_count_24h": 5
+    "upcoming_events": [],
+    "risk_level": "clear",
+    "hours_until_next": 999,
+    "event_count_24h": 0
   },
   "social": {
     "sentiment": 0.0,
@@ -72,12 +31,12 @@
   "trending": {
     "trending_coins": [
       "Bitcoin",
-      "Zcash",
-      "EVAA Protocol",
-      "NEAR Protocol",
-      "Quantum Resistant Ledger",
+      "Quantus",
       "Starknet",
-      "Hyperliquid"
+      "World Liberty Financial",
+      "Algorand",
+      "Hyperliquid",
+      "Zcash"
     ],
     "btc_in_trending": true,
     "trend_count": 7

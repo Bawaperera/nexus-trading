@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T17:38:08.604382+00:00",
+  "timestamp": "2026-12-05T23:39:24.234402+00:00",
   "composite_signal": 0.02,
   "signal_label": "Neutral",
   "onchain_score_adj": 0,
@@ -30,12 +30,12 @@
   },
   "trending": {
     "trending_coins": [
-      "Bitcoin",
       "Starknet",
       "Algorand",
+      "Quantum Resistant Ledger",
       "Nervos Network",
-      "Zcash",
-      "USDC",
+      "Bitcoin",
+      "Quantus",
       "Solana"
     ],
     "btc_in_trending": true,

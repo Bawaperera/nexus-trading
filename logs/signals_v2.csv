@@ -1719,3 +1719,4 @@ timestamp,pattern,direction,timeframe,status,score,confluences,entry,stop_loss,t
 2026-12-06T05:00:52.935398+00:00,double_top,bearish,4h,AWAITING_RETEST,72,4,57787.89,61685.97,54160.68,0.93,False,-0.3516,8
 2026-12-06T05:00:53.404608+00:00,bear_flag,bearish,1h,FORMING,63,3,40876.14,44991.77,37006.5,0.94,False,-0.3516,8
 2026-12-06T05:00:53.871990+00:00,descending_triangle,bearish,1h,FORMING,61,3,42013.68,52579.2,31511.21,0.99,False,-0.3516,8
+2026-12-06T14:56:36.388431+00:00,double_top,bearish,4h,AWAITING_RETEST,67,4,57778.73,61675.9,54132.38,0.94,False,-0.106,8

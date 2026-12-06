@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T05:00:52.459463+00:00",
+  "timestamp": "2026-12-06T14:56:35.715580+00:00",
   "composite_signal": 0.02,
   "signal_label": "Neutral",
   "onchain_score_adj": 0,
@@ -30,13 +30,13 @@
   },
   "trending": {
     "trending_coins": [
-      "Starknet",
       "Bitcoin",
-      "Algorand",
-      "Quantus",
+      "Starknet",
       "Pudgy Penguins",
-      "Solana",
-      "Hedera"
+      "Quantus",
+      "Hyperliquid",
+      "Ethereum",
+      "Solana"
     ],
     "btc_in_trending": true,
     "trend_count": 7

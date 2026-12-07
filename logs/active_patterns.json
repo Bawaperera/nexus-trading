@@ -1,59 +1,24 @@
 {
-  "scan_time": "2026-12-07T03:56:31.984672+00:00",
-  "btc_price": 47114.19,
+  "scan_time": "2026-12-07T14:29:37.586866+00:00",
+  "btc_price": 46386.08,
   "daily_trend": "bearish",
   "4h_trend": "bearish",
   "weekly_trend": "bearish",
-  "bull_count": 1,
+  "bull_count": 0,
   "fg_value": 6,
-  "sentiment_score": -0.3875,
+  "sentiment_score": -0.3349,
   "patterns": [
-    {
-      "name": "double_top",
-      "direction": "bearish",
-      "timeframe": "4h",
-      "status": "AWAITING_RETEST",
-      "entry": 57778.73,
-      "stop_loss": 61596.41,
-      "target": 54132.38,
-      "risk_reward": 0.96,
-      "confidence": 0.75,
-      "score": 67,
-      "n_confluences": 4,
-      "tradeable_signal": true,
-      "tradeable_autotrade": false,
-      "already_traded": false,
-      "component_scores": {
-        "pattern": 19,
-        "mtf": 15,
-        "retest": 8,
-        "volume": 15,
-        "rsi": 0,
-        "sentiment": 10,
-        "onchain": 0,
-        "memory": 0
-      },
-      "reasons": [
-        "+19 Pattern confidence 75%",
-        "+15 MTF 3/4 timeframes aligned",
-        "+8 Status: AWAITING_RETEST",
-        "+15 Volume 4.0\u00d7 average",
-        "+0 RSI 25 (risky)",
-        "+10 Sentiment -0.39",
-        "R:R 1.0 < 2.0 min: auto-trade blocked (unlocks at RETEST_CONFIRMED)"
-      ]
-    },
     {
       "name": "rising_wedge",
       "direction": "bearish",
       "timeframe": "1h",
-      "status": "BREAKOUT",
-      "entry": 46877.71,
-      "stop_loss": 47426.95,
-      "target": 42794.64,
-      "risk_reward": 7.43,
+      "status": "RETEST_CONFIRMED",
+      "entry": 47985.58,
+      "stop_loss": 48294.35,
+      "target": 44136.97,
+      "risk_reward": 12.46,
       "confidence": 0.62,
-      "score": 61,
+      "score": 65,
       "n_confluences": 4,
       "tradeable_signal": true,
       "tradeable_autotrade": true,
@@ -61,8 +26,8 @@
       "component_scores": {
         "pattern": 16,
         "mtf": 15,
-        "retest": 5,
-        "volume": 15,
+        "retest": 20,
+        "volume": 4,
         "rsi": 0,
         "sentiment": 10,
         "onchain": 0,
@@ -71,10 +36,10 @@
       "reasons": [
         "+16 Pattern confidence 62%",
         "+15 MTF 3/4 timeframes aligned",
-        "+5 Status: BREAKOUT",
-        "+15 Volume 4.0\u00d7 average",
-        "+0 RSI 25 (risky)",
-        "+10 Sentiment -0.39"
+        "+20 Status: RETEST_CONFIRMED",
+        "+4 Volume 1.2\u00d7 average",
+        "+0 RSI 23 (risky)",
+        "+10 Sentiment -0.33"
       ]
     }
   ]

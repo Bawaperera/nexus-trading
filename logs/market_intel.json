@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T01:32:29.865178+00:00",
+  "timestamp": "2026-12-09T13:58:51.371711+00:00",
   "composite_signal": 0.02,
   "signal_label": "Neutral",
   "onchain_score_adj": 0,
@@ -20,7 +20,7 @@
         "title": "Federal Funds Rate",
         "time_utc": "14:00 UTC",
         "impact": "High",
-        "hours_until": 17.5,
+        "hours_until": 5.0,
         "forecast": "4.25%",
         "previous": "4.00%"
       },
@@ -28,7 +28,7 @@
         "title": "FOMC Economic Projections",
         "time_utc": "14:00 UTC",
         "impact": "High",
-        "hours_until": 17.5,
+        "hours_until": 5.0,
         "forecast": "",
         "previous": ""
       },
@@ -36,7 +36,7 @@
         "title": "FOMC Statement",
         "time_utc": "14:00 UTC",
         "impact": "High",
-        "hours_until": 17.5,
+        "hours_until": 5.0,
         "forecast": "",
         "previous": ""
       },
@@ -44,14 +44,30 @@
         "title": "FOMC Press Conference",
         "time_utc": "14:30 UTC",
         "impact": "High",
-        "hours_until": 18.0,
+        "hours_until": 5.5,
         "forecast": "",
         "previous": ""
+      },
+      {
+        "title": "Core CPI m/m",
+        "time_utc": "08:30 UTC",
+        "impact": "High",
+        "hours_until": 23.5,
+        "forecast": "0.2%",
+        "previous": "0.3%"
+      },
+      {
+        "title": "Core CPI y/y",
+        "time_utc": "08:30 UTC",
+        "impact": "High",
+        "hours_until": 23.5,
+        "forecast": "2.9%",
+        "previous": "2.6%"
       }
     ],
     "risk_level": "medium",
-    "hours_until_next": 17.5,
-    "event_count_24h": 4
+    "hours_until_next": 5.0,
+    "event_count_24h": 8
   },
   "social": {
     "sentiment": 0.0,
@@ -63,13 +79,13 @@
   },
   "trending": {
     "trending_coins": [
+      "Saturn",
+      "IoTeX",
       "Bitcoin",
-      "ZetaChain",
       "Official Trump",
-      "Pudgy Penguins",
-      "Solana",
-      "Starknet",
-      "Zcash"
+      "OpenEden",
+      "Ethena",
+      "Hyperliquid"
     ],
     "btc_in_trending": true,
     "trend_count": 7

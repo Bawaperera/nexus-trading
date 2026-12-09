@@ -1,81 +1,11 @@
 {
-  "scan_time": "2026-12-08T15:03:04.261294+00:00",
-  "btc_price": 46643.71,
+  "scan_time": "2026-12-09T01:32:29.870352+00:00",
+  "btc_price": 47397.18,
   "daily_trend": "bearish",
   "4h_trend": "bearish",
   "weekly_trend": "bearish",
-  "bull_count": 0,
-  "fg_value": 7,
-  "sentiment_score": -0.0758,
-  "patterns": [
-    {
-      "name": "falling_wedge",
-      "direction": "bullish",
-      "timeframe": "4h",
-      "status": "RETEST_CONFIRMED",
-      "entry": 43385.66,
-      "stop_loss": 42839.11,
-      "target": 55621.27,
-      "risk_reward": 22.39,
-      "confidence": 0.62,
-      "score": 67,
-      "n_confluences": 4,
-      "tradeable_signal": true,
-      "tradeable_autotrade": true,
-      "already_traded": false,
-      "component_scores": {
-        "pattern": 16,
-        "mtf": 0,
-        "retest": 20,
-        "volume": 15,
-        "rsi": 10,
-        "sentiment": 6,
-        "onchain": 0,
-        "memory": 0
-      },
-      "reasons": [
-        "+16 Pattern confidence 62%",
-        "+0 MTF 0/4 timeframes aligned",
-        "+20 Status: RETEST_CONFIRMED",
-        "+15 Volume 4.8\u00d7 average",
-        "+10 RSI 25 (oversold/overbought)",
-        "+6 Sentiment -0.08"
-      ]
-    },
-    {
-      "name": "head_and_shoulders",
-      "direction": "bearish",
-      "timeframe": "1h",
-      "status": "FORMING",
-      "entry": 45441.94,
-      "stop_loss": 48293.36,
-      "target": 42162.53,
-      "risk_reward": 1.15,
-      "confidence": 0.75,
-      "score": 60,
-      "n_confluences": 3,
-      "tradeable_signal": true,
-      "tradeable_autotrade": false,
-      "already_traded": false,
-      "component_scores": {
-        "pattern": 19,
-        "mtf": 20,
-        "retest": 0,
-        "volume": 15,
-        "rsi": 0,
-        "sentiment": 6,
-        "onchain": 0,
-        "memory": 0
-      },
-      "reasons": [
-        "+19 Pattern confidence 75%",
-        "+20 MTF 4/4 timeframes aligned",
-        "+0 Status: FORMING",
-        "+15 Volume 4.8\u00d7 average",
-        "+0 RSI 25 (risky)",
-        "+6 Sentiment -0.08",
-        "R:R 1.1 < 2.0 min: auto-trade blocked (unlocks at RETEST_CONFIRMED)"
-      ]
-    }
-  ]
+  "bull_count": 1,
+  "fg_value": 5,
+  "sentiment_score": -0.2351,
+  "patterns": []
 }

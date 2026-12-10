@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T04:55:18.625999+00:00",
+  "timestamp": "2026-12-10T20:27:55.660722+00:00",
   "composite_signal": 0.02,
   "signal_label": "Neutral",
   "onchain_score_adj": 0,
@@ -17,41 +17,17 @@
   "macro": {
     "upcoming_events": [
       {
-        "title": "Core CPI m/m",
-        "time_utc": "08:30 UTC",
-        "impact": "High",
-        "hours_until": 8.6,
-        "forecast": "0.2%",
-        "previous": "0.3%"
-      },
-      {
-        "title": "Core CPI y/y",
-        "time_utc": "08:30 UTC",
-        "impact": "High",
-        "hours_until": 8.6,
-        "forecast": "2.9%",
-        "previous": "2.6%"
-      },
-      {
-        "title": "CPI m/m",
-        "time_utc": "08:30 UTC",
-        "impact": "High",
-        "hours_until": 8.6,
-        "forecast": "-0.1%",
-        "previous": "0.4%"
-      },
-      {
-        "title": "CPI y/y",
-        "time_utc": "08:30 UTC",
-        "impact": "High",
-        "hours_until": 8.6,
-        "forecast": "3.7%",
-        "previous": "3.7%"
+        "title": "FOMC Member Waller Speaks",
+        "time_utc": "14:00 UTC",
+        "impact": "Medium",
+        "hours_until": 22.5,
+        "forecast": "",
+        "previous": ""
       }
     ],
-    "risk_level": "medium",
-    "hours_until_next": 8.6,
-    "event_count_24h": 4
+    "risk_level": "low",
+    "hours_until_next": 22.5,
+    "event_count_24h": 1
   },
   "social": {
     "sentiment": 0.0,
@@ -63,13 +39,13 @@
   },
   "trending": {
     "trending_coins": [
+      "Solana",
+      "cat wif sword",
       "Pudgy Penguins",
       "Bitcoin",
-      "Saturn",
-      "Venice Token",
-      "IoTeX",
-      "ZetaChain",
-      "Starknet"
+      "NEAR Protocol",
+      "Bittensor",
+      "Ethereum"
     ],
     "btc_in_trending": true,
     "trend_count": 7

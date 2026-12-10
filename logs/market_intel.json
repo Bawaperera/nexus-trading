@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T13:58:51.371711+00:00",
+  "timestamp": "2026-12-10T04:55:18.625999+00:00",
   "composite_signal": 0.02,
   "signal_label": "Neutral",
   "onchain_score_adj": 0,
@@ -17,42 +17,10 @@
   "macro": {
     "upcoming_events": [
       {
-        "title": "Federal Funds Rate",
-        "time_utc": "14:00 UTC",
-        "impact": "High",
-        "hours_until": 5.0,
-        "forecast": "4.25%",
-        "previous": "4.00%"
-      },
-      {
-        "title": "FOMC Economic Projections",
-        "time_utc": "14:00 UTC",
-        "impact": "High",
-        "hours_until": 5.0,
-        "forecast": "",
-        "previous": ""
-      },
-      {
-        "title": "FOMC Statement",
-        "time_utc": "14:00 UTC",
-        "impact": "High",
-        "hours_until": 5.0,
-        "forecast": "",
-        "previous": ""
-      },
-      {
-        "title": "FOMC Press Conference",
-        "time_utc": "14:30 UTC",
-        "impact": "High",
-        "hours_until": 5.5,
-        "forecast": "",
-        "previous": ""
-      },
-      {
         "title": "Core CPI m/m",
         "time_utc": "08:30 UTC",
         "impact": "High",
-        "hours_until": 23.5,
+        "hours_until": 8.6,
         "forecast": "0.2%",
         "previous": "0.3%"
       },
@@ -60,14 +28,30 @@
         "title": "Core CPI y/y",
         "time_utc": "08:30 UTC",
         "impact": "High",
-        "hours_until": 23.5,
+        "hours_until": 8.6,
         "forecast": "2.9%",
         "previous": "2.6%"
+      },
+      {
+        "title": "CPI m/m",
+        "time_utc": "08:30 UTC",
+        "impact": "High",
+        "hours_until": 8.6,
+        "forecast": "-0.1%",
+        "previous": "0.4%"
+      },
+      {
+        "title": "CPI y/y",
+        "time_utc": "08:30 UTC",
+        "impact": "High",
+        "hours_until": 8.6,
+        "forecast": "3.7%",
+        "previous": "3.7%"
       }
     ],
     "risk_level": "medium",
-    "hours_until_next": 5.0,
-    "event_count_24h": 8
+    "hours_until_next": 8.6,
+    "event_count_24h": 4
   },
   "social": {
     "sentiment": 0.0,
@@ -79,13 +63,13 @@
   },
   "trending": {
     "trending_coins": [
-      "Saturn",
-      "IoTeX",
+      "Pudgy Penguins",
       "Bitcoin",
-      "Official Trump",
-      "OpenEden",
-      "Ethena",
-      "Hyperliquid"
+      "Saturn",
+      "Venice Token",
+      "IoTeX",
+      "ZetaChain",
+      "Starknet"
     ],
     "btc_in_trending": true,
     "trend_count": 7

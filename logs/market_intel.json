@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-12T03:53:21.303551+00:00",
+  "timestamp": "2026-12-12T19:08:36.130875+00:00",
   "composite_signal": 0.02,
   "signal_label": "Neutral",
   "onchain_score_adj": 0,
@@ -30,13 +30,13 @@
   },
   "trending": {
     "trending_coins": [
+      "Pons",
       "Pudgy Penguins",
+      "Hyperliquid",
+      "Solana",
       "Bitway",
       "Bitcoin",
-      "NEAR Protocol",
-      "Pearl",
-      "Algorand",
-      "Zcash"
+      "Bittensor"
     ],
     "btc_in_trending": true,
     "trend_count": 7

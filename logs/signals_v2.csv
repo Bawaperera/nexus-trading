@@ -1738,3 +1738,4 @@ timestamp,pattern,direction,timeframe,status,score,confluences,entry,stop_loss,t
 2026-12-11T10:45:11.446336+00:00,head_and_shoulders,bearish,1h,BREAKOUT,69,4,47145.71,48768.97,43276.27,2.38,False,-0.1896,5
 2026-12-11T10:45:12.039349+00:00,descending_triangle,bearish,1h,BREAKOUT,66,4,46519.71,50730.22,42337.99,0.99,False,-0.1896,5
 2026-12-12T03:53:22.043812+00:00,rising_wedge,bearish,4h,RETEST_CONFIRMED,72,4,48214.74,48749.65,41928.14,11.75,False,-0.0934,7
+2026-12-13T08:19:10.888045+00:00,ascending_triangle,bullish,1h,BREAKOUT,60,5,48237.64,46360.7,50087.57,0.99,False,0.0354,7

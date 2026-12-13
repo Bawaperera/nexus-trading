@@ -1,11 +1,47 @@
 {
-  "scan_time": "2026-12-12T19:08:36.135054+00:00",
-  "btc_price": 47685.1,
+  "scan_time": "2026-12-13T08:19:10.888291+00:00",
+  "btc_price": 48474.9,
   "daily_trend": "bearish",
-  "4h_trend": "bearish",
+  "4h_trend": "bullish",
   "weekly_trend": "bearish",
-  "bull_count": 1,
+  "bull_count": 2,
   "fg_value": 7,
-  "sentiment_score": -0.2143,
-  "patterns": []
+  "sentiment_score": 0.0354,
+  "patterns": [
+    {
+      "name": "ascending_triangle",
+      "direction": "bullish",
+      "timeframe": "1h",
+      "status": "BREAKOUT",
+      "entry": 48237.64,
+      "stop_loss": 46360.7,
+      "target": 50087.57,
+      "risk_reward": 0.99,
+      "confidence": 0.65,
+      "score": 60,
+      "n_confluences": 5,
+      "tradeable_signal": true,
+      "tradeable_autotrade": false,
+      "already_traded": false,
+      "component_scores": {
+        "pattern": 16,
+        "mtf": 8,
+        "retest": 5,
+        "volume": 15,
+        "rsi": 10,
+        "sentiment": 6,
+        "onchain": 0,
+        "memory": 0
+      },
+      "reasons": [
+        "+16 Pattern confidence 65%",
+        "+8 MTF 2/4 timeframes aligned",
+        "+5 Status: BREAKOUT",
+        "+15 Volume 6.4\u00d7 average",
+        "+10 RSI 35 (oversold/overbought)",
+        "+6 Sentiment +0.04",
+        "R:R 1.0 < 2.0 min: auto-trade blocked (unlocks at RETEST_CONFIRMED)"
+      ]
+    }
+  ]
 }

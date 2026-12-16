@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T12:20:29.391483+00:00",
+  "timestamp": "2026-12-16T06:14:07.784765+00:00",
   "composite_signal": 0.02,
   "signal_label": "Neutral",
   "onchain_score_adj": 0,
@@ -17,24 +17,24 @@
   "macro": {
     "upcoming_events": [
       {
-        "title": "Core PPI m/m",
+        "title": "Core Retail Sales m/m",
         "time_utc": "08:30 UTC",
         "impact": "High",
-        "hours_until": 1.2,
-        "forecast": "0.2%",
-        "previous": "0.3%"
+        "hours_until": 7.3,
+        "forecast": "-0.1%",
+        "previous": "0.6%"
       },
       {
-        "title": "PPI m/m",
+        "title": "Retail Sales m/m",
         "time_utc": "08:30 UTC",
         "impact": "High",
-        "hours_until": 1.2,
-        "forecast": "-0.1%",
-        "previous": "0.3%"
+        "hours_until": 7.3,
+        "forecast": "0.0%",
+        "previous": "0.2%"
       }
     ],
     "risk_level": "medium",
-    "hours_until_next": 1.2,
+    "hours_until_next": 7.3,
     "event_count_24h": 2
   },
   "social": {
@@ -48,12 +48,12 @@
   "trending": {
     "trending_coins": [
       "Bitcoin",
+      "Algorand",
+      "Pons",
+      "Lighter",
+      "Venice Token",
       "Zcash",
-      "Starknet",
-      "Ethereum",
-      "OpenEden",
-      "Pudgy Penguins",
-      "Pearl"
+      "Hyperliquid"
     ],
     "btc_in_trending": true,
     "trend_count": 7

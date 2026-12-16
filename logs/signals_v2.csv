@@ -1743,3 +1743,4 @@ timestamp,pattern,direction,timeframe,status,score,confluences,entry,stop_loss,t
 2026-12-14T15:04:26.791906+00:00,double_top,bearish,1h,BREAKOUT,65,4,47418.12,48686.63,46177.09,0.98,False,-0.1286,6
 2026-12-14T15:04:27.499928+00:00,head_and_shoulders,bearish,4h,FORMING,64,3,45857.56,48703.76,40701.99,1.81,False,-0.1286,6
 2026-12-15T12:20:30.013812+00:00,double_top,bearish,1h,RETEST_CONFIRMED,69,4,46579.76,46818.3,45041.38,6.45,False,-0.1349,5
+2026-12-16T06:14:08.321798+00:00,head_and_shoulders,bearish,4h,RETEST_CONFIRMED,73,4,45854.75,46321.44,40694.36,11.06,False,-0.1218,6

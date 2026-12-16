@@ -1,41 +1,35 @@
 {
-  "timestamp": "2026-12-16T06:14:07.784765+00:00",
-  "composite_signal": 0.02,
+  "timestamp": "2026-12-16T17:42:28.817860+00:00",
+  "composite_signal": -0.0549,
   "signal_label": "Neutral",
-  "onchain_score_adj": 0,
-  "warnings": [],
+  "onchain_score_adj": -2,
+  "warnings": [
+    "\u26a0\ufe0f Crowded longs (3.11x) \u2014 long squeeze possible"
+  ],
   "derivatives": {
-    "funding_rate": 0.0,
+    "funding_rate": 6.369e-05,
     "funding_signal": "Neutral \u2014 balanced",
-    "open_interest_btc": 0.0,
-    "oi_change_pct": 0.0,
-    "long_short_ratio": 1.0,
-    "long_pct": 50.0,
-    "short_pct": 50.0,
-    "top_trader_ls": 1.0
+    "open_interest_btc": 116307.569,
+    "oi_change_pct": 0.85,
+    "long_short_ratio": 3.1085,
+    "long_pct": 75.66,
+    "short_pct": 24.34,
+    "top_trader_ls": 2.2364
   },
   "macro": {
     "upcoming_events": [
       {
-        "title": "Core Retail Sales m/m",
+        "title": "Philly Fed Manufacturing Index",
         "time_utc": "08:30 UTC",
-        "impact": "High",
-        "hours_until": 7.3,
-        "forecast": "-0.1%",
-        "previous": "0.6%"
-      },
-      {
-        "title": "Retail Sales m/m",
-        "time_utc": "08:30 UTC",
-        "impact": "High",
-        "hours_until": 7.3,
-        "forecast": "0.0%",
-        "previous": "0.2%"
+        "impact": "Medium",
+        "hours_until": 19.8,
+        "forecast": "12.3",
+        "previous": "6.3"
       }
     ],
-    "risk_level": "medium",
-    "hours_until_next": 7.3,
-    "event_count_24h": 2
+    "risk_level": "low",
+    "hours_until_next": 19.8,
+    "event_count_24h": 1
   },
   "social": {
     "sentiment": 0.0,
@@ -48,11 +42,11 @@
   "trending": {
     "trending_coins": [
       "Bitcoin",
-      "Algorand",
-      "Pons",
-      "Lighter",
       "Venice Token",
-      "Zcash",
+      "Sui",
+      "Solana",
+      "NEAR Protocol",
+      "Bittensor",
       "Hyperliquid"
     ],
     "btc_in_trending": true,

@@ -1,12 +1,12 @@
 {
-  "scan_time": "2026-12-17T17:28:42.453159+00:00",
-  "btc_price": 46155.46,
+  "scan_time": "2026-12-17T21:39:23.709960+00:00",
+  "btc_price": 45864.0,
   "daily_trend": "bearish",
   "4h_trend": "bearish",
   "weekly_trend": "bearish",
   "bull_count": 1,
   "fg_value": 8,
-  "sentiment_score": -0.1492,
+  "sentiment_score": -0.1172,
   "patterns": [
     {
       "name": "head_and_shoulders",
@@ -14,7 +14,7 @@
       "timeframe": "4h",
       "status": "BREAKOUT",
       "entry": 45854.75,
-      "stop_loss": 48747.88,
+      "stop_loss": 48749.87,
       "target": 40694.36,
       "risk_reward": 1.78,
       "confidence": 0.75,
@@ -37,10 +37,44 @@
         "+19 Pattern confidence 75%",
         "+15 MTF 3/4 timeframes aligned",
         "+5 Status: BREAKOUT",
-        "+15 Volume 2.5\u00d7 average",
-        "+0 RSI 35 (risky)",
-        "+10 Sentiment -0.15",
+        "+15 Volume 4.3\u00d7 average",
+        "+0 RSI 34 (risky)",
+        "+10 Sentiment -0.12",
         "R:R 1.8 < 2.0 min: auto-trade blocked (unlocks at RETEST_CONFIRMED)"
+      ]
+    },
+    {
+      "name": "rising_wedge",
+      "direction": "bearish",
+      "timeframe": "1h",
+      "status": "BREAKOUT",
+      "entry": 45763.37,
+      "stop_loss": 46267.86,
+      "target": 43320.13,
+      "risk_reward": 4.84,
+      "confidence": 0.62,
+      "score": 61,
+      "n_confluences": 4,
+      "tradeable_signal": true,
+      "tradeable_autotrade": true,
+      "already_traded": false,
+      "component_scores": {
+        "pattern": 16,
+        "mtf": 15,
+        "retest": 5,
+        "volume": 15,
+        "rsi": 0,
+        "sentiment": 10,
+        "onchain": 0,
+        "memory": 0
+      },
+      "reasons": [
+        "+16 Pattern confidence 62%",
+        "+15 MTF 3/4 timeframes aligned",
+        "+5 Status: BREAKOUT",
+        "+15 Volume 4.3\u00d7 average",
+        "+0 RSI 34 (risky)",
+        "+10 Sentiment -0.12"
       ]
     }
   ]

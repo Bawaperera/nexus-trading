@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T17:28:41.842930+00:00",
+  "timestamp": "2026-12-17T21:39:22.640130+00:00",
   "composite_signal": 0.02,
   "signal_label": "Neutral",
   "onchain_score_adj": 0,
@@ -20,7 +20,7 @@
         "title": "Revised UoM Consumer Sentiment",
         "time_utc": "10:00 UTC",
         "impact": "Medium",
-        "hours_until": 21.5,
+        "hours_until": 17.3,
         "forecast": "55.8",
         "previous": "55.7"
       },
@@ -28,13 +28,13 @@
         "title": "Revised UoM Inflation Expectations",
         "time_utc": "10:00 UTC",
         "impact": "Medium",
-        "hours_until": 21.5,
+        "hours_until": 17.3,
         "forecast": "",
         "previous": "3.5%"
       }
     ],
     "risk_level": "low",
-    "hours_until_next": 21.5,
+    "hours_until_next": 17.3,
     "event_count_24h": 2
   },
   "social": {
@@ -47,13 +47,13 @@
   },
   "trending": {
     "trending_coins": [
-      "Bitcoin",
+      "NATIX Network",
       "Ethereum",
       "Ethena",
-      "Solana",
-      "Venice Token",
-      "Starknet",
-      "EigenCloud (prev. EigenLayer)"
+      "Bitcoin",
+      "Bittensor",
+      "Zcash",
+      "Solana"
     ],
     "btc_in_trending": true,
     "trend_count": 7

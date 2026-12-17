@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T23:39:57.559927+00:00",
+  "timestamp": "2026-12-17T04:01:05.429376+00:00",
   "composite_signal": 0.02,
   "signal_label": "Neutral",
   "onchain_score_adj": 0,
@@ -20,13 +20,13 @@
         "title": "Philly Fed Manufacturing Index",
         "time_utc": "08:30 UTC",
         "impact": "Medium",
-        "hours_until": 13.8,
+        "hours_until": 9.5,
         "forecast": "12.3",
         "previous": "6.3"
       }
     ],
     "risk_level": "low",
-    "hours_until_next": 13.8,
+    "hours_until_next": 9.5,
     "event_count_24h": 1
   },
   "social": {
@@ -39,13 +39,13 @@
   },
   "trending": {
     "trending_coins": [
-      "Bitcoin",
-      "Zcash",
+      "Notcoin",
       "Solana",
-      "NEAR Protocol",
-      "Starknet",
-      "XRP",
-      "Venice Token"
+      "Bitcoin",
+      "GenLayer",
+      "Lighter",
+      "Bittensor",
+      "Hyperliquid"
     ],
     "btc_in_trending": true,
     "trend_count": 7

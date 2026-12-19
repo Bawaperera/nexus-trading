@@ -1769,3 +1769,4 @@ timestamp,pattern,direction,timeframe,status,score,confluences,entry,stop_loss,t
 2026-12-19T09:46:35.571291+00:00,double_bottom,bullish,1h,RETEST_CONFIRMED,74,5,45181.2,44967.18,46553.58,6.41,False,-0.1927,12
 2026-12-19T09:46:36.247606+00:00,ascending_triangle,bullish,1h,BREAKOUT,60,5,47146.59,43766.02,50484.37,0.99,False,-0.1927,12
 2026-12-19T19:27:09.396667+00:00,falling_wedge,bullish,daily,RETEST_CONFIRMED,69,4,43514.54,42600.63,64813.34,23.31,False,-0.415,12
+2026-12-19T22:40:52.818185+00:00,falling_wedge,bullish,daily,RETEST_CONFIRMED,69,4,43512.61,42598.92,64828.34,23.33,False,-0.4441,12

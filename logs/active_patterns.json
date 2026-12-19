@@ -1,25 +1,25 @@
 {
-  "scan_time": "2026-12-19T03:17:51.496044+00:00",
-  "btc_price": 46789.39,
+  "scan_time": "2026-12-19T09:46:36.247804+00:00",
+  "btc_price": 46931.59,
   "daily_trend": "bearish",
   "4h_trend": "bullish",
   "weekly_trend": "bearish",
   "bull_count": 2,
   "fg_value": 12,
-  "sentiment_score": -0.2119,
+  "sentiment_score": -0.1927,
   "patterns": [
     {
       "name": "falling_wedge",
       "direction": "bullish",
       "timeframe": "daily",
       "status": "RETEST_CONFIRMED",
-      "entry": 43496.77,
-      "stop_loss": 42582.87,
-      "target": 64795.58,
-      "risk_reward": 23.31,
+      "entry": 43512.61,
+      "stop_loss": 42598.92,
+      "target": 64828.34,
+      "risk_reward": 23.33,
       "confidence": 0.62,
-      "score": 69,
-      "n_confluences": 4,
+      "score": 75,
+      "n_confluences": 5,
       "tradeable_signal": true,
       "tradeable_autotrade": true,
       "already_traded": false,
@@ -29,7 +29,7 @@
         "retest": 20,
         "volume": 15,
         "rsi": 10,
-        "sentiment": 0,
+        "sentiment": 6,
         "onchain": 0,
         "memory": 0
       },
@@ -37,9 +37,9 @@
         "+16 Pattern confidence 62%",
         "+8 MTF 2/4 timeframes aligned",
         "+20 Status: RETEST_CONFIRMED",
-        "+15 Volume 4.8\u00d7 average",
-        "+10 RSI 37 (oversold/overbought)",
-        "+0 Sentiment -0.21"
+        "+15 Volume 3.5\u00d7 average",
+        "+10 RSI 38 (oversold/overbought)",
+        "+6 Sentiment -0.19"
       ]
     },
     {
@@ -47,13 +47,13 @@
       "direction": "bullish",
       "timeframe": "1h",
       "status": "RETEST_CONFIRMED",
-      "entry": 45180.59,
-      "stop_loss": 44829.26,
-      "target": 46552.36,
-      "risk_reward": 3.9,
+      "entry": 45181.2,
+      "stop_loss": 44967.18,
+      "target": 46553.58,
+      "risk_reward": 6.41,
       "confidence": 0.6,
-      "score": 68,
-      "n_confluences": 4,
+      "score": 74,
+      "n_confluences": 5,
       "tradeable_signal": true,
       "tradeable_autotrade": true,
       "already_traded": false,
@@ -63,7 +63,7 @@
         "retest": 20,
         "volume": 15,
         "rsi": 10,
-        "sentiment": 0,
+        "sentiment": 6,
         "onchain": 0,
         "memory": 0
       },
@@ -71,9 +71,44 @@
         "+15 Pattern confidence 60%",
         "+8 MTF 2/4 timeframes aligned",
         "+20 Status: RETEST_CONFIRMED",
-        "+15 Volume 4.8\u00d7 average",
-        "+10 RSI 37 (oversold/overbought)",
-        "+0 Sentiment -0.21"
+        "+15 Volume 3.5\u00d7 average",
+        "+10 RSI 38 (oversold/overbought)",
+        "+6 Sentiment -0.19"
+      ]
+    },
+    {
+      "name": "ascending_triangle",
+      "direction": "bullish",
+      "timeframe": "1h",
+      "status": "BREAKOUT",
+      "entry": 47146.59,
+      "stop_loss": 43766.02,
+      "target": 50484.37,
+      "risk_reward": 0.99,
+      "confidence": 0.65,
+      "score": 60,
+      "n_confluences": 5,
+      "tradeable_signal": true,
+      "tradeable_autotrade": false,
+      "already_traded": false,
+      "component_scores": {
+        "pattern": 16,
+        "mtf": 8,
+        "retest": 5,
+        "volume": 15,
+        "rsi": 10,
+        "sentiment": 6,
+        "onchain": 0,
+        "memory": 0
+      },
+      "reasons": [
+        "+16 Pattern confidence 65%",
+        "+8 MTF 2/4 timeframes aligned",
+        "+5 Status: BREAKOUT",
+        "+15 Volume 3.5\u00d7 average",
+        "+10 RSI 38 (oversold/overbought)",
+        "+6 Sentiment -0.19",
+        "R:R 1.0 < 2.0 min: auto-trade blocked (unlocks at RETEST_CONFIRMED)"
       ]
     }
   ]

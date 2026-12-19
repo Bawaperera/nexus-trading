@@ -1,11 +1,46 @@
 {
-  "scan_time": "2026-12-19T15:18:24.707824+00:00",
-  "btc_price": 47290.24,
+  "scan_time": "2026-12-19T19:27:09.396879+00:00",
+  "btc_price": 46984.26,
   "daily_trend": "bearish",
   "4h_trend": "bullish",
   "weekly_trend": "bearish",
   "bull_count": 2,
   "fg_value": 12,
-  "sentiment_score": -0.4559,
-  "patterns": []
+  "sentiment_score": -0.415,
+  "patterns": [
+    {
+      "name": "falling_wedge",
+      "direction": "bullish",
+      "timeframe": "daily",
+      "status": "RETEST_CONFIRMED",
+      "entry": 43514.54,
+      "stop_loss": 42600.63,
+      "target": 64813.34,
+      "risk_reward": 23.31,
+      "confidence": 0.62,
+      "score": 69,
+      "n_confluences": 4,
+      "tradeable_signal": true,
+      "tradeable_autotrade": true,
+      "already_traded": false,
+      "component_scores": {
+        "pattern": 16,
+        "mtf": 8,
+        "retest": 20,
+        "volume": 15,
+        "rsi": 10,
+        "sentiment": 0,
+        "onchain": 0,
+        "memory": 0
+      },
+      "reasons": [
+        "+16 Pattern confidence 62%",
+        "+8 MTF 2/4 timeframes aligned",
+        "+20 Status: RETEST_CONFIRMED",
+        "+15 Volume 3.3\u00d7 average",
+        "+10 RSI 38 (oversold/overbought)",
+        "+0 Sentiment -0.41"
+      ]
+    }
+  ]
 }

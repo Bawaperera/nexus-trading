@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T23:15:28.623728+00:00",
+  "timestamp": "2026-12-19T03:17:49.539378+00:00",
   "composite_signal": 0.02,
   "signal_label": "Neutral",
   "onchain_score_adj": 0,
@@ -31,12 +31,12 @@
   "trending": {
     "trending_coins": [
       "GALA",
-      "Solana",
-      "Pump.fun",
-      "Aero",
       "Bitcoin",
+      "Solana",
+      "Pepe",
       "Monad",
-      "Aave"
+      "Sui",
+      "XRP"
     ],
     "btc_in_trending": true,
     "trend_count": 7

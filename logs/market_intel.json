@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20T22:02:17.588372+00:00",
+  "timestamp": "2026-12-21T01:44:33.981969+00:00",
   "composite_signal": 0.02,
   "signal_label": "Neutral",
   "onchain_score_adj": 0,
@@ -30,13 +30,13 @@
   },
   "trending": {
     "trending_coins": [
-      "Venice Token",
-      "Ondo",
       "Bitcoin",
-      "Useless Coin",
+      "Ondo",
+      "NEAR Protocol",
+      "Zcash",
       "Pons",
-      "Starknet",
-      "Solana"
+      "Venice Token",
+      "Pump.fun"
     ],
     "btc_in_trending": true,
     "trend_count": 7

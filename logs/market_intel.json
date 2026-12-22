@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-22T08:16:09.772554+00:00",
+  "timestamp": "2026-12-22T16:22:15.202212+00:00",
   "composite_signal": 0.02,
   "signal_label": "Neutral",
   "onchain_score_adj": 0,
@@ -17,17 +17,33 @@
   "macro": {
     "upcoming_events": [
       {
-        "title": "CB Consumer Confidence",
-        "time_utc": "10:00 UTC",
+        "title": "Core PCE Price Index m/m",
+        "time_utc": "08:30 UTC",
+        "impact": "High",
+        "hours_until": 21.1,
+        "forecast": "0.2%",
+        "previous": "0.3%"
+      },
+      {
+        "title": "Final GDP q/q",
+        "time_utc": "08:30 UTC",
+        "impact": "High",
+        "hours_until": 21.1,
+        "forecast": "4.3%",
+        "previous": "4.3%"
+      },
+      {
+        "title": "Final GDP Price Index q/q",
+        "time_utc": "08:30 UTC",
         "impact": "Medium",
-        "hours_until": 6.7,
-        "forecast": "101.6",
-        "previous": "103.3"
+        "hours_until": 21.1,
+        "forecast": "1.9%",
+        "previous": "1.9%"
       }
     ],
-    "risk_level": "low",
-    "hours_until_next": 6.7,
-    "event_count_24h": 1
+    "risk_level": "medium",
+    "hours_until_next": 21.1,
+    "event_count_24h": 3
   },
   "social": {
     "sentiment": 0.0,
@@ -40,12 +56,12 @@
   "trending": {
     "trending_coins": [
       "Ondo",
-      "Initia",
-      "Solana",
-      "Zcash",
+      "Lighter",
       "Bitcoin",
       "Venice Token",
-      "Ethereum"
+      "Artificial Superintelligence Alliance",
+      "NEAR Protocol",
+      "World Liberty Financial"
     ],
     "btc_in_trending": true,
     "trend_count": 7

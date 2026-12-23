@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T16:10:10.273606+00:00",
+  "timestamp": "2026-12-23T21:44:47.661607+00:00",
   "composite_signal": 0.02,
   "signal_label": "Neutral",
   "onchain_score_adj": 0,
@@ -30,13 +30,13 @@
   },
   "trending": {
     "trending_coins": [
-      "Zcash",
+      "Official Trump",
       "Bitcoin",
+      "Ondo",
+      "Zcash",
       "Solana",
-      "Starknet",
-      "Venice Token",
-      "Pearl",
-      "Hyperliquid"
+      "Bittensor",
+      "Venice Token"
     ],
     "btc_in_trending": true,
     "trend_count": 7

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T08:06:06.291329+00:00",
+  "timestamp": "2026-12-23T16:10:10.273606+00:00",
   "composite_signal": 0.02,
   "signal_label": "Neutral",
   "onchain_score_adj": 0,
@@ -15,35 +15,10 @@
     "top_trader_ls": 1.0
   },
   "macro": {
-    "upcoming_events": [
-      {
-        "title": "Core PCE Price Index m/m",
-        "time_utc": "08:30 UTC",
-        "impact": "High",
-        "hours_until": 5.4,
-        "forecast": "0.2%",
-        "previous": "0.3%"
-      },
-      {
-        "title": "Final GDP q/q",
-        "time_utc": "08:30 UTC",
-        "impact": "High",
-        "hours_until": 5.4,
-        "forecast": "4.3%",
-        "previous": "4.3%"
-      },
-      {
-        "title": "Final GDP Price Index q/q",
-        "time_utc": "08:30 UTC",
-        "impact": "Medium",
-        "hours_until": 5.4,
-        "forecast": "1.9%",
-        "previous": "1.9%"
-      }
-    ],
-    "risk_level": "medium",
-    "hours_until_next": 5.4,
-    "event_count_24h": 3
+    "upcoming_events": [],
+    "risk_level": "clear",
+    "hours_until_next": 999,
+    "event_count_24h": 0
   },
   "social": {
     "sentiment": 0.0,
@@ -55,13 +30,13 @@
   },
   "trending": {
     "trending_coins": [
-      "DIA",
       "Zcash",
       "Bitcoin",
-      "GenLayer",
+      "Solana",
+      "Starknet",
       "Venice Token",
-      "Chainlink",
-      "Solana"
+      "Pearl",
+      "Hyperliquid"
     ],
     "btc_in_trending": true,
     "trend_count": 7

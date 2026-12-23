@@ -1,11 +1,11 @@
 {
-  "scan_time": "2026-12-23T08:06:06.297852+00:00",
-  "btc_price": 47361.43,
+  "scan_time": "2026-12-23T16:10:10.279292+00:00",
+  "btc_price": 46617.98,
   "daily_trend": "bearish",
   "4h_trend": "bullish",
   "weekly_trend": "bearish",
   "bull_count": 2,
   "fg_value": 10,
-  "sentiment_score": -0.289,
+  "sentiment_score": -0.2404,
   "patterns": []
 }

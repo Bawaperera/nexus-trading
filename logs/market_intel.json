@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T21:44:47.661607+00:00",
+  "timestamp": "2026-12-24T02:06:37.852773+00:00",
   "composite_signal": 0.02,
   "signal_label": "Neutral",
   "onchain_score_adj": 0,
@@ -32,11 +32,11 @@
     "trending_coins": [
       "Official Trump",
       "Bitcoin",
-      "Ondo",
       "Zcash",
-      "Solana",
-      "Bittensor",
-      "Venice Token"
+      "Kaspa",
+      "Starknet",
+      "Ethereum",
+      "Geodnet"
     ],
     "btc_in_trending": true,
     "trend_count": 7

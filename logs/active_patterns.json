@@ -1,22 +1,22 @@
 {
-  "scan_time": "2026-12-24T09:41:28.228861+00:00",
-  "btc_price": 48198.29,
+  "scan_time": "2026-12-24T16:57:23.527537+00:00",
+  "btc_price": 49799.86,
   "daily_trend": "bearish",
   "4h_trend": "bullish",
   "weekly_trend": "bearish",
   "bull_count": 2,
   "fg_value": 13,
-  "sentiment_score": -0.0678,
+  "sentiment_score": -0.0007,
   "patterns": [
     {
       "name": "ascending_triangle",
       "direction": "bullish",
       "timeframe": "4h",
       "status": "RETEST_CONFIRMED",
-      "entry": 47425.03,
-      "stop_loss": 46902.28,
-      "target": 51041.24,
-      "risk_reward": 6.92,
+      "entry": 47965.42,
+      "stop_loss": 47426.45,
+      "target": 52122.02,
+      "risk_reward": 7.71,
       "confidence": 0.65,
       "score": 72,
       "n_confluences": 5,
@@ -37,9 +37,43 @@
         "+16 Pattern confidence 65%",
         "+8 MTF 2/4 timeframes aligned",
         "+20 Status: RETEST_CONFIRMED",
-        "+15 Volume 3.1\u00d7 average",
-        "+7 RSI 45 (neutral)",
-        "+6 Sentiment -0.07"
+        "+15 Volume 3.2\u00d7 average",
+        "+7 RSI 49 (neutral)",
+        "+6 Sentiment -0.00"
+      ]
+    },
+    {
+      "name": "ascending_triangle",
+      "direction": "bullish",
+      "timeframe": "1h",
+      "status": "RETEST_CONFIRMED",
+      "entry": 48439.36,
+      "stop_loss": 48120.81,
+      "target": 50793.63,
+      "risk_reward": 7.39,
+      "confidence": 0.65,
+      "score": 72,
+      "n_confluences": 5,
+      "tradeable_signal": true,
+      "tradeable_autotrade": true,
+      "already_traded": false,
+      "component_scores": {
+        "pattern": 16,
+        "mtf": 8,
+        "retest": 20,
+        "volume": 15,
+        "rsi": 7,
+        "sentiment": 6,
+        "onchain": 0,
+        "memory": 0
+      },
+      "reasons": [
+        "+16 Pattern confidence 65%",
+        "+8 MTF 2/4 timeframes aligned",
+        "+20 Status: RETEST_CONFIRMED",
+        "+15 Volume 3.2\u00d7 average",
+        "+7 RSI 49 (neutral)",
+        "+6 Sentiment -0.00"
       ]
     },
     {
@@ -47,10 +81,10 @@
       "direction": "bullish",
       "timeframe": "daily",
       "status": "RETEST_CONFIRMED",
-      "entry": 43408.95,
-      "stop_loss": 42660.23,
-      "target": 58953.17,
-      "risk_reward": 20.76,
+      "entry": 43559.61,
+      "stop_loss": 42763.0,
+      "target": 59140.79,
+      "risk_reward": 19.56,
       "confidence": 0.62,
       "score": 72,
       "n_confluences": 5,
@@ -71,9 +105,9 @@
         "+16 Pattern confidence 62%",
         "+8 MTF 2/4 timeframes aligned",
         "+20 Status: RETEST_CONFIRMED",
-        "+15 Volume 3.1\u00d7 average",
-        "+7 RSI 45 (neutral)",
-        "+6 Sentiment -0.07"
+        "+15 Volume 3.2\u00d7 average",
+        "+7 RSI 49 (neutral)",
+        "+6 Sentiment -0.00"
       ]
     },
     {
@@ -81,10 +115,10 @@
       "direction": "bullish",
       "timeframe": "4h",
       "status": "RETEST_CONFIRMED",
-      "entry": 47419.67,
-      "stop_loss": 46896.92,
-      "target": 51030.52,
-      "risk_reward": 6.91,
+      "entry": 47419.08,
+      "stop_loss": 46880.11,
+      "target": 51029.34,
+      "risk_reward": 6.7,
       "confidence": 0.6,
       "score": 71,
       "n_confluences": 5,
@@ -105,9 +139,9 @@
         "+15 Pattern confidence 60%",
         "+8 MTF 2/4 timeframes aligned",
         "+20 Status: RETEST_CONFIRMED",
-        "+15 Volume 3.1\u00d7 average",
-        "+7 RSI 45 (neutral)",
-        "+6 Sentiment -0.07"
+        "+15 Volume 3.2\u00d7 average",
+        "+7 RSI 49 (neutral)",
+        "+6 Sentiment -0.00"
       ]
     },
     {
@@ -115,10 +149,10 @@
       "direction": "bullish",
       "timeframe": "1h",
       "status": "RETEST_CONFIRMED",
-      "entry": 47436.41,
-      "stop_loss": 47276.16,
-      "target": 48783.87,
-      "risk_reward": 8.41,
+      "entry": 47435.98,
+      "stop_loss": 47117.43,
+      "target": 48786.87,
+      "risk_reward": 4.24,
       "confidence": 0.6,
       "score": 71,
       "n_confluences": 5,
@@ -139,9 +173,9 @@
         "+15 Pattern confidence 60%",
         "+8 MTF 2/4 timeframes aligned",
         "+20 Status: RETEST_CONFIRMED",
-        "+15 Volume 3.1\u00d7 average",
-        "+7 RSI 45 (neutral)",
-        "+6 Sentiment -0.07"
+        "+15 Volume 3.2\u00d7 average",
+        "+7 RSI 49 (neutral)",
+        "+6 Sentiment -0.00"
       ]
     }
   ]

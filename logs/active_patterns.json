@@ -1,11 +1,149 @@
 {
-  "scan_time": "2026-12-26T15:26:33.501635+00:00",
-  "btc_price": 49373.9,
+  "scan_time": "2026-12-26T19:50:27.784668+00:00",
+  "btc_price": 49435.4,
   "daily_trend": "bearish",
   "4h_trend": "bullish",
   "weekly_trend": "bearish",
-  "bull_count": 1,
+  "bull_count": 2,
   "fg_value": 15,
-  "sentiment_score": -0.1879,
-  "patterns": []
+  "sentiment_score": -0.2623,
+  "patterns": [
+    {
+      "name": "falling_wedge",
+      "direction": "bullish",
+      "timeframe": "daily",
+      "status": "RETEST_CONFIRMED",
+      "entry": 43849.35,
+      "stop_loss": 42974.75,
+      "target": 59014.05,
+      "risk_reward": 17.34,
+      "confidence": 0.62,
+      "score": 66,
+      "n_confluences": 4,
+      "tradeable_signal": true,
+      "tradeable_autotrade": true,
+      "already_traded": false,
+      "component_scores": {
+        "pattern": 16,
+        "mtf": 8,
+        "retest": 20,
+        "volume": 15,
+        "rsi": 7,
+        "sentiment": 0,
+        "onchain": 0,
+        "memory": 0
+      },
+      "reasons": [
+        "+16 Pattern confidence 62%",
+        "+8 MTF 2/4 timeframes aligned",
+        "+20 Status: RETEST_CONFIRMED",
+        "+15 Volume 3.5\u00d7 average",
+        "+7 RSI 48 (neutral)",
+        "+0 Sentiment -0.26"
+      ]
+    },
+    {
+      "name": "double_bottom",
+      "direction": "bullish",
+      "timeframe": "4h",
+      "status": "RETEST_CONFIRMED",
+      "entry": 47419.08,
+      "stop_loss": 47148.69,
+      "target": 51029.34,
+      "risk_reward": 13.35,
+      "confidence": 0.6,
+      "score": 65,
+      "n_confluences": 4,
+      "tradeable_signal": true,
+      "tradeable_autotrade": true,
+      "already_traded": false,
+      "component_scores": {
+        "pattern": 15,
+        "mtf": 8,
+        "retest": 20,
+        "volume": 15,
+        "rsi": 7,
+        "sentiment": 0,
+        "onchain": 0,
+        "memory": 0
+      },
+      "reasons": [
+        "+15 Pattern confidence 60%",
+        "+8 MTF 2/4 timeframes aligned",
+        "+20 Status: RETEST_CONFIRMED",
+        "+15 Volume 3.5\u00d7 average",
+        "+7 RSI 48 (neutral)",
+        "+0 Sentiment -0.26"
+      ]
+    },
+    {
+      "name": "double_top",
+      "direction": "bearish",
+      "timeframe": "1h",
+      "status": "BREAKOUT",
+      "entry": 49126.01,
+      "stop_loss": 50670.33,
+      "target": 47603.75,
+      "risk_reward": 0.99,
+      "confidence": 0.75,
+      "score": 64,
+      "n_confluences": 5,
+      "tradeable_signal": true,
+      "tradeable_autotrade": false,
+      "already_traded": false,
+      "component_scores": {
+        "pattern": 19,
+        "mtf": 8,
+        "retest": 5,
+        "volume": 15,
+        "rsi": 7,
+        "sentiment": 10,
+        "onchain": 0,
+        "memory": 0
+      },
+      "reasons": [
+        "+19 Pattern confidence 75%",
+        "+8 MTF 2/4 timeframes aligned",
+        "+5 Status: BREAKOUT",
+        "+15 Volume 3.5\u00d7 average",
+        "+7 RSI 48 (neutral)",
+        "+10 Sentiment -0.26",
+        "R:R 1.0 < 2.0 min: auto-trade blocked (unlocks at RETEST_CONFIRMED)"
+      ]
+    },
+    {
+      "name": "rising_wedge",
+      "direction": "bearish",
+      "timeframe": "4h",
+      "status": "BREAKOUT",
+      "entry": 49325.23,
+      "stop_loss": 50255.03,
+      "target": 45515.53,
+      "risk_reward": 4.1,
+      "confidence": 0.62,
+      "score": 61,
+      "n_confluences": 5,
+      "tradeable_signal": true,
+      "tradeable_autotrade": true,
+      "already_traded": false,
+      "component_scores": {
+        "pattern": 16,
+        "mtf": 8,
+        "retest": 5,
+        "volume": 15,
+        "rsi": 7,
+        "sentiment": 10,
+        "onchain": 0,
+        "memory": 0
+      },
+      "reasons": [
+        "+16 Pattern confidence 62%",
+        "+8 MTF 2/4 timeframes aligned",
+        "+5 Status: BREAKOUT",
+        "+15 Volume 3.5\u00d7 average",
+        "+7 RSI 48 (neutral)",
+        "+10 Sentiment -0.26"
+      ]
+    }
+  ]
 }

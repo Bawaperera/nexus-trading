@@ -1,25 +1,25 @@
 {
-  "scan_time": "2026-12-27T10:51:53.717305+00:00",
-  "btc_price": 49749.12,
+  "scan_time": "2026-12-27T17:13:35.496515+00:00",
+  "btc_price": 49876.42,
   "daily_trend": "bearish",
   "4h_trend": "bullish",
   "weekly_trend": "bearish",
   "bull_count": 2,
   "fg_value": 16,
-  "sentiment_score": -0.261,
+  "sentiment_score": -0.1153,
   "patterns": [
     {
       "name": "falling_wedge",
       "direction": "bullish",
       "timeframe": "daily",
       "status": "RETEST_CONFIRMED",
-      "entry": 44011.52,
-      "stop_loss": 43136.27,
-      "target": 58877.27,
-      "risk_reward": 16.98,
+      "entry": 44030.78,
+      "stop_loss": 43156.18,
+      "target": 58919.11,
+      "risk_reward": 17.02,
       "confidence": 0.62,
-      "score": 66,
-      "n_confluences": 4,
+      "score": 72,
+      "n_confluences": 5,
       "tradeable_signal": true,
       "tradeable_autotrade": true,
       "already_traded": false,
@@ -29,7 +29,7 @@
         "retest": 20,
         "volume": 15,
         "rsi": 7,
-        "sentiment": 0,
+        "sentiment": 6,
         "onchain": 0,
         "memory": 0
       },
@@ -37,9 +37,9 @@
         "+16 Pattern confidence 62%",
         "+8 MTF 2/4 timeframes aligned",
         "+20 Status: RETEST_CONFIRMED",
-        "+15 Volume 5.7\u00d7 average",
+        "+15 Volume 2.9\u00d7 average",
         "+7 RSI 49 (neutral)",
-        "+0 Sentiment -0.26"
+        "+6 Sentiment -0.12"
       ]
     },
     {
@@ -47,10 +47,10 @@
       "direction": "bearish",
       "timeframe": "4h",
       "status": "BREAKOUT",
-      "entry": 50001.76,
-      "stop_loss": 50679.85,
-      "target": 46163.78,
-      "risk_reward": 5.66,
+      "entry": 50283.17,
+      "stop_loss": 50921.82,
+      "target": 46473.47,
+      "risk_reward": 5.97,
       "confidence": 0.62,
       "score": 61,
       "n_confluences": 5,
@@ -71,9 +71,44 @@
         "+16 Pattern confidence 62%",
         "+8 MTF 2/4 timeframes aligned",
         "+5 Status: BREAKOUT",
-        "+15 Volume 5.7\u00d7 average",
+        "+15 Volume 2.9\u00d7 average",
         "+7 RSI 49 (neutral)",
-        "+10 Sentiment -0.26"
+        "+10 Sentiment -0.12"
+      ]
+    },
+    {
+      "name": "double_bottom",
+      "direction": "bullish",
+      "timeframe": "1h",
+      "status": "BREAKOUT",
+      "entry": 49691.25,
+      "stop_loss": 48641.28,
+      "target": 50720.91,
+      "risk_reward": 0.98,
+      "confidence": 0.75,
+      "score": 60,
+      "n_confluences": 5,
+      "tradeable_signal": true,
+      "tradeable_autotrade": false,
+      "already_traded": false,
+      "component_scores": {
+        "pattern": 19,
+        "mtf": 8,
+        "retest": 5,
+        "volume": 15,
+        "rsi": 7,
+        "sentiment": 6,
+        "onchain": 0,
+        "memory": 0
+      },
+      "reasons": [
+        "+19 Pattern confidence 75%",
+        "+8 MTF 2/4 timeframes aligned",
+        "+5 Status: BREAKOUT",
+        "+15 Volume 2.9\u00d7 average",
+        "+7 RSI 49 (neutral)",
+        "+6 Sentiment -0.12",
+        "R:R 1.0 < 2.0 min: auto-trade blocked (unlocks at RETEST_CONFIRMED)"
       ]
     }
   ]

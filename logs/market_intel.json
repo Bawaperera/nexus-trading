@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-28T09:05:38.187847+00:00",
+  "timestamp": "2026-12-28T20:29:58.165165+00:00",
   "composite_signal": 0.02,
   "signal_label": "Neutral",
   "onchain_score_adj": 0,
@@ -30,13 +30,13 @@
   },
   "trending": {
     "trending_coins": [
-      "Pi Network",
-      "Venice Token",
-      "Solana",
+      "Magma Finance",
       "Bitcoin",
-      "XRP",
-      "Aave",
-      "Bittensor"
+      "Official Trump",
+      "Ondo",
+      "Venice Token",
+      "Pump.fun",
+      "NEAR Protocol"
     ],
     "btc_in_trending": true,
     "trend_count": 7

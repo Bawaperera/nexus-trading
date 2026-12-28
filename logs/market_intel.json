@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T21:44:22.051065+00:00",
+  "timestamp": "2026-12-28T01:52:00.233638+00:00",
   "composite_signal": 0.02,
   "signal_label": "Neutral",
   "onchain_score_adj": 0,
@@ -30,12 +30,12 @@
   },
   "trending": {
     "trending_coins": [
-      "Le Chonk",
-      "Zcash",
-      "Pump.fun",
       "Bitcoin",
+      "Venice Token",
       "Ethereum",
-      "Solana",
+      "SPX6900",
+      "Lighter",
+      "Pump.fun",
       "Starknet"
     ],
     "btc_in_trending": true,

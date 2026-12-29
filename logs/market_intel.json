@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-28T20:29:58.165165+00:00",
-  "composite_signal": 0.02,
+  "timestamp": "2026-12-29T03:21:39.244454+00:00",
+  "composite_signal": 0.0,
   "signal_label": "Neutral",
   "onchain_score_adj": 0,
   "warnings": [],
@@ -30,15 +30,15 @@
   },
   "trending": {
     "trending_coins": [
-      "Magma Finance",
-      "Bitcoin",
-      "Official Trump",
-      "Ondo",
       "Venice Token",
+      "Magma Finance",
       "Pump.fun",
-      "NEAR Protocol"
+      "Lighter",
+      "Ondo",
+      "Bittensor",
+      "Pearl"
     ],
-    "btc_in_trending": true,
+    "btc_in_trending": false,
     "trend_count": 7
   }
 }

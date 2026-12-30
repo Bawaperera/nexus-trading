@@ -1833,3 +1833,4 @@ timestamp,pattern,direction,timeframe,status,score,confluences,entry,stop_loss,t
 2026-12-30T01:02:16.188141+00:00,bear_flag,bearish,daily,FORMING,66,4,42485.36,50794.83,36038.11,0.78,False,-0.1878,10
 2026-12-30T01:02:16.892440+00:00,descending_triangle,bearish,daily,FORMING,64,4,43754.22,64598.16,23056.84,0.99,False,-0.1878,10
 2026-12-30T16:43:56.175829+00:00,falling_wedge,bullish,daily,RETEST_CONFIRMED,64,4,44456.99,43724.2,59048.56,19.91,False,-0.1991,10
+2026-12-30T22:36:45.037739+00:00,falling_wedge,bullish,daily,RETEST_CONFIRMED,66,4,44526.23,43793.43,59117.8,19.91,False,-0.2039,10

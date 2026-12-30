@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-30T01:02:14.775873+00:00",
-  "composite_signal": 0.02,
+  "timestamp": "2026-12-30T08:51:23.102760+00:00",
+  "composite_signal": 0.0,
   "signal_label": "Neutral",
   "onchain_score_adj": 0,
   "warnings": [],
@@ -20,13 +20,13 @@
         "title": "FOMC Meeting Minutes",
         "time_utc": "14:00 UTC",
         "impact": "High",
-        "hours_until": 18.0,
+        "hours_until": 10.1,
         "forecast": "",
         "previous": ""
       }
     ],
     "risk_level": "medium",
-    "hours_until_next": 18.0,
+    "hours_until_next": 10.1,
     "event_count_24h": 1
   },
   "social": {
@@ -39,15 +39,15 @@
   },
   "trending": {
     "trending_coins": [
+      "Bittensor",
       "Magma Finance",
-      "Starknet",
-      "Bitcoin",
       "Venice Token",
-      "Pepe",
-      "Pump.fun",
-      "Ethereum"
+      "Banana Gun",
+      "Hyperliquid",
+      "Starknet",
+      "SkyAI"
     ],
-    "btc_in_trending": true,
+    "btc_in_trending": false,
     "trend_count": 7
   }
 }

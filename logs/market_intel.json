@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-31T11:47:31.700717+00:00",
-  "composite_signal": 0.02,
+  "timestamp": "2026-12-31T19:17:47.110213+00:00",
+  "composite_signal": 0.0,
   "signal_label": "Neutral",
   "onchain_score_adj": 0,
   "warnings": [],
@@ -30,15 +30,15 @@
   },
   "trending": {
     "trending_coins": [
-      "NEAR Protocol",
-      "Bittensor",
-      "Venice Token",
-      "Bitcoin",
+      "Magma Finance",
       "Zcash",
-      "Sui",
-      "Magma Finance"
+      "Venice Token",
+      "Starknet",
+      "Solana",
+      "NEAR Protocol",
+      "Hyperliquid"
     ],
-    "btc_in_trending": true,
+    "btc_in_trending": false,
     "trend_count": 7
   }
 }

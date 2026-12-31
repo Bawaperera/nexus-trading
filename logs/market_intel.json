@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T03:17:25.971684+00:00",
+  "timestamp": "2026-12-31T11:47:31.700717+00:00",
   "composite_signal": 0.02,
   "signal_label": "Neutral",
   "onchain_score_adj": 0,
@@ -30,13 +30,13 @@
   },
   "trending": {
     "trending_coins": [
+      "NEAR Protocol",
       "Bittensor",
-      "Starknet",
-      "Magma Finance",
-      "Lighter",
-      "Bitcoin",
       "Venice Token",
-      "SkyAI"
+      "Bitcoin",
+      "Zcash",
+      "Sui",
+      "Magma Finance"
     ],
     "btc_in_trending": true,
     "trend_count": 7

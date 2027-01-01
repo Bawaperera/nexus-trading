@@ -1,11 +1,117 @@
 {
-  "scan_time": "2027-01-01T09:04:53.833844+00:00",
-  "btc_price": 49383.18,
+  "scan_time": "2027-01-01T17:51:07.216640+00:00",
+  "btc_price": 49198.58,
   "daily_trend": "bearish",
   "4h_trend": "bullish",
   "weekly_trend": "bearish",
   "bull_count": 1,
   "fg_value": 19,
-  "sentiment_score": -0.2815,
-  "patterns": []
+  "sentiment_score": -0.2375,
+  "patterns": [
+    {
+      "name": "descending_triangle",
+      "direction": "bearish",
+      "timeframe": "1h",
+      "status": "BREAKOUT",
+      "entry": 48982.69,
+      "stop_loss": 51402.38,
+      "target": 46583.02,
+      "risk_reward": 0.99,
+      "confidence": 0.65,
+      "score": 68,
+      "n_confluences": 5,
+      "tradeable_signal": true,
+      "tradeable_autotrade": false,
+      "already_traded": false,
+      "component_scores": {
+        "pattern": 16,
+        "mtf": 15,
+        "retest": 5,
+        "volume": 15,
+        "rsi": 7,
+        "sentiment": 10,
+        "onchain": 0,
+        "memory": 0
+      },
+      "reasons": [
+        "+16 Pattern confidence 65%",
+        "+15 MTF 3/4 timeframes aligned",
+        "+5 Status: BREAKOUT",
+        "+15 Volume 3.2\u00d7 average",
+        "+7 RSI 48 (neutral)",
+        "+10 Sentiment -0.24",
+        "R:R 1.0 < 2.0 min: auto-trade blocked (unlocks at RETEST_CONFIRMED)"
+      ]
+    },
+    {
+      "name": "bear_flag",
+      "direction": "bearish",
+      "timeframe": "daily",
+      "status": "FORMING",
+      "entry": 42485.36,
+      "stop_loss": 51795.37,
+      "target": 38861.2,
+      "risk_reward": 0.39,
+      "confidence": 0.7,
+      "score": 65,
+      "n_confluences": 4,
+      "tradeable_signal": true,
+      "tradeable_autotrade": false,
+      "already_traded": false,
+      "component_scores": {
+        "pattern": 18,
+        "mtf": 15,
+        "retest": 0,
+        "volume": 15,
+        "rsi": 7,
+        "sentiment": 10,
+        "onchain": 0,
+        "memory": 0
+      },
+      "reasons": [
+        "+18 Pattern confidence 70%",
+        "+15 MTF 3/4 timeframes aligned",
+        "+0 Status: FORMING",
+        "+15 Volume 3.2\u00d7 average",
+        "+7 RSI 48 (neutral)",
+        "+10 Sentiment -0.24",
+        "R:R 0.4 < 2.0 min: auto-trade blocked (unlocks at RETEST_CONFIRMED)"
+      ]
+    },
+    {
+      "name": "descending_triangle",
+      "direction": "bearish",
+      "timeframe": "daily",
+      "status": "FORMING",
+      "entry": 43752.62,
+      "stop_loss": 64624.06,
+      "target": 23035.39,
+      "risk_reward": 0.99,
+      "confidence": 0.65,
+      "score": 63,
+      "n_confluences": 4,
+      "tradeable_signal": true,
+      "tradeable_autotrade": false,
+      "already_traded": false,
+      "component_scores": {
+        "pattern": 16,
+        "mtf": 15,
+        "retest": 0,
+        "volume": 15,
+        "rsi": 7,
+        "sentiment": 10,
+        "onchain": 0,
+        "memory": 0
+      },
+      "reasons": [
+        "+16 Pattern confidence 65%",
+        "+15 MTF 3/4 timeframes aligned",
+        "+0 Status: FORMING",
+        "+15 Volume 3.2\u00d7 average",
+        "+7 RSI 48 (neutral)",
+        "+10 Sentiment -0.24",
+        "R:R 1.0 < 2.0 min: auto-trade blocked (unlocks at RETEST_CONFIRMED)"
+      ]
+    }
+  ]
 }

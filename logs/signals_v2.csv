@@ -1853,3 +1853,6 @@ timestamp,pattern,direction,timeframe,status,score,confluences,entry,stop_loss,t
 2027-01-01T23:03:18.906089+00:00,descending_triangle,bearish,1h,RETEST_CONFIRMED,80,5,48777.91,49044.72,46311.97,9.24,False,-0.0084,19
 2027-01-01T23:03:19.387400+00:00,falling_wedge,bullish,daily,RETEST_CONFIRMED,64,4,45048.37,44277.24,59629.27,18.91,False,-0.0084,19
 2027-01-01T23:03:19.889449+00:00,bear_flag,bearish,daily,FORMING,62,4,42485.36,51795.37,38861.2,0.39,False,-0.0084,19
+2027-01-02T04:15:15.428016+00:00,descending_triangle,bearish,1h,BREAKOUT,69,5,47107.55,51210.47,43067.9,0.98,False,-0.1222,12
+2027-01-02T04:15:16.100969+00:00,bear_flag,bearish,daily,FORMING,66,4,42485.36,51796.21,38858.04,0.39,False,-0.1222,12
+2027-01-02T04:15:16.776534+00:00,descending_triangle,bearish,daily,FORMING,64,4,43754.22,62253.4,25408.45,0.99,False,-0.1222,12
